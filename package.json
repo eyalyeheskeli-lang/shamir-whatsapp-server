@@ -1,0 +1,14 @@
+{
+  "name": "shamir-whatsapp-server",
+  "version": "1.0.0",
+  "description": "WhatsApp server for Shamir Medical Center transport system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "twilio": "^4.19.0"
+  }
+}
